@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <filter id="paper" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="4" seed="11" result="noise"/>
+      <feDiffuseLighting in="noise" lighting-color="#F6F1E7" surfaceScale="1.2">
+        <feDistantLight azimuth="45" elevation="65"/>
+      </feDiffuseLighting>
+    </filter>
+    <filter id="wash" x="-15%" y="-15%" width="130%" height="130%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="3" seed="5" result="w"/>
+      <feDisplacementMap in="SourceGraphic" in2="w" scale="6"/>
+    </filter>
+    <radialGradient id="burgundyWash" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#8E2537" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#6E1423" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#520B17" stop-opacity="0.88"/>
+    </radialGradient>
+    <radialGradient id="ochreWash" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#E0BC7A" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#B8893E" stop-opacity="0.88"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Warm Cream Archival Paper Background -->
+  <rect width="1280" height="720" fill="#F5EFE4"/>
+  <rect width="1280" height="720" filter="url(#paper)" opacity="0.26"/>
+
+  <!-- Delicate pencil construction grid & concentric calibration rings -->
+  <g stroke="#1C1817" stroke-opacity="0.12" stroke-width="1.2" fill="none">
+    <line x1="120" y1="360" x2="1160" y2="360" stroke-dasharray="6 8"/>
+    <line x1="640" y1="70" x2="640" y2="650" stroke-dasharray="6 8"/>
+    <circle cx="640" cy="360" r="195"/>
+    <circle cx="640" cy="360" r="300" stroke-dasharray="4 7"/>
+  </g>
+
+  <!-- Soft watercolor wash underlays -->
+  <ellipse cx="420" cy="240" rx="140" ry="90" fill="#6E1423" opacity="0.06" filter="url(#wash)"/>
+  <ellipse cx="860" cy="480" rx="150" ry="95" fill="#B8893E" opacity="0.08" filter="url(#wash)"/>
+
+  <!-- Flowing Calligraphic Decision Tree Branches (Ink & Burgundy) -->
+  <g fill="none" stroke-linecap="round" filter="url(#wash)">
+    <!-- Primary root paths -->
+    <path d="M 220 360 C 310 360, 340 210, 445 210" stroke="#1C1817" stroke-width="3.2" opacity="0.85"/>
+    <path d="M 220 360 C 310 360, 340 510, 445 510" stroke="#6E1423" stroke-width="3.2" opacity="0.85"/>
+    <path d="M 220 360 L 640 360" stroke="#1C1817" stroke-width="2.4" opacity="0.65"/>
+
+    <!-- Mid governance branches -->
+    <path d="M 445 210 C 530 210, 560 155, 640 155" stroke="#6E1423" stroke-width="2.8" opacity="0.8"/>
+    <path d="M 445 210 C 530 210, 560 360, 640 360" stroke="#1C1817" stroke-width="2.2" opacity="0.6"/>
+    <path d="M 445 510 C 530 510, 560 565, 640 565" stroke="#6E1423" stroke-width="2.8" opacity="0.8"/>
+    <path d="M 445 510 C 530 510, 560 360, 640 360" stroke="#B8893E" stroke-width="2.4" opacity="0.75"/>
+
+    <!-- Drift & Audit convergence branches -->
+    <path d="M 640 155 C 735 155, 765 255, 855 255" stroke="#1C1817" stroke-width="2.6" opacity="0.75"/>
+    <path d="M 640 360 C 735 360, 765 255, 855 255" stroke="#6E1423" stroke-width="2.6" opacity="0.8"/>
+    <path d="M 640 360 C 735 360, 765 465, 855 465" stroke="#B8893E" stroke-width="2.8" opacity="0.85"/>
+    <path d="M 640 565 C 735 565, 765 465, 855 465" stroke="#1C1817" stroke-width="2.6" opacity="0.75"/>
+
+    <!-- Final Decision Sink -->
+    <path d="M 855 255 C 945 255, 975 360, 1060 360" stroke="#6E1423" stroke-width="3.4" opacity="0.9"/>
+    <path d="M 855 465 C 945 465, 975 360, 1060 360" stroke="#1C1817" stroke-width="3.4" opacity="0.85"/>
+  </g>
+
+  <!-- Subtle PSI Drift sinusoidal ink wave along lower frame -->
+  <path d="M 240 620 Q 340 585, 440 620 T 640 620 T 840 620 T 1040 620" fill="none" stroke="#6E1423" stroke-width="2" stroke-opacity="0.35" stroke-dasharray="3 5"/>
+
+  <!-- Hand-painted Gouache & Ink Nodes -->
+  <g filter="url(#wash)">
+    <!-- Input Root Node -->
+    <circle cx="220" cy="360" r="30" fill="url(#burgundyWash)" stroke="#1C1817" stroke-width="2.4"/>
+    <circle cx="220" cy="360" r="10" fill="#F6F1E7"/>
+
+    <!-- Branch Nodes -->
+    <circle cx="445" cy="210" r="24" fill="url(#ochreWash)" stroke="#1C1817" stroke-width="2.2"/>
+    <circle cx="445" cy="510" r="24" fill="url(#burgundyWash)" stroke="#1C1817" stroke-width="2.2"/>
+
+    <!-- Middle Layer -->
+    <circle cx="640" cy="155" r="19" fill="#F6F1E7" stroke="#6E1423" stroke-width="3"/>
+    <circle cx="640" cy="360" r="36" fill="url(#burgundyWash)" stroke="#1C1817" stroke-width="2.6"/>
+    <circle cx="640" cy="360" r="16" fill="#F6F1E7" opacity="0.92"/>
+    <circle cx="640" cy="360" r="6" fill="#6E1423"/>
+    <circle cx="640" cy="565" r="19" fill="#F6F1E7" stroke="#1C1817" stroke-width="3"/>
+
+    <!-- Converging Layer -->
+    <circle cx="855" cy="255" r="24" fill="url(#burgundyWash)" stroke="#1C1817" stroke-width="2.2"/>
+    <circle cx="855" cy="465" r="24" fill="url(#ochreWash)" stroke="#1C1817" stroke-width="2.2"/>
+
+    <!-- Final Decision Seal -->
+    <circle cx="1060" cy="360" r="32" fill="#1C1817"/>
+    <circle cx="1060" cy="360" r="21" fill="url(#burgundyWash)"/>
+    <circle cx="1060" cy="360" r="7" fill="#F6F1E7"/>
+  </g>
+</svg>

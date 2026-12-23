@@ -1,0 +1,8 @@
+sketch-portfolio
+dist
+node_modules
+public/assets.zip
+public/assets/3d gif
+public/assets/voyage
+.git
+*.log

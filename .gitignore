@@ -1,0 +1,27 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+.vercel/
+*.tsbuildinfo
+
+# Nested app build artifacts
+sketch-portfolio/node_modules/
+sketch-portfolio/dist/
+sketch-portfolio/.vercel/
+
+# Secrets & local env
+.env
+.env.local
+.env.*.local
+
+# Unused heavy backup/experiment assets kept only locally
+public/assets.zip
+public/assets/3d gif/
+public/assets/voyage/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
+
+.vercel

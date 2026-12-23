@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #f6f1e7;
+  --cream-dark: #ede4d3;
+  --burgundy: #6e1423;
+  --burgundy-deep: #520b17;
+  --burgundy-soft: #8e2537;
+  --ink: #1c1817;
+  --ink-muted: #635954;
+  --rule: rgba(28, 24, 23, 0.14);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  background-color: var(--cream);
+  color: var(--ink);
+  font-family: 'Instrument Sans', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  overflow-x: clip;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+::selection {
+  background-color: #6e1423;
+  color: #f6f1e7;
+}
+
+/* Subtle cold-press watercolor paper tooth */
+.paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.25  0 0 0 0 0.18  0 0 0 0 0.14  0 0 0 0.055 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 220px 220px;
+  will-change: transform;
+  transform: translateZ(0);
+}
+
+/* Masking tape strips for archival print frame */
+.masking-tape {
+  background: linear-gradient(
+    180deg,
+    rgba(241, 229, 198, 0.88) 0%,
+    rgba(232, 217, 180, 0.78) 100%
+  );
+  box-shadow: 0 2px 6px rgba(28, 24, 23, 0.12);
+  backdrop-filter: blur(2px);
+  border-left: 1px dashed rgba(28, 24, 23, 0.16);
+  border-right: 1px dashed rgba(28, 24, 23, 0.16);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
