@@ -439,13 +439,16 @@ const ContentCard = ({ content, isOpen, onClose, isMobile }) => {
                                     }}
                                         onMouseOver={(e) => e.currentTarget.style.transform = 'translateY(-5px)'}
                                         onMouseOut={(e) => e.currentTarget.style.transform = 'translateY(0)'}
-                                        onClick={() => window.open(item.url || content.url || '#', '_blank')}
+                                        onClick={() => {
+                                            const link = item.url || content.url;
+                                            if (link && link !== '#') window.open(link, '_blank', 'noopener,noreferrer');
+                                        }}
                                     >
                                         <div style={{
                                             position: 'relative',
                                             width: '100%',
-                                            paddingBottom: '141%', // A4 Portrait ratio
-                                            backgroundColor: '#eee',
+                                            paddingBottom: '75%',
+                                            backgroundColor: '#f6f1e7',
                                             border: '2px solid #1a1a1a',
                                             overflow: 'hidden',
                                             borderRadius: '2px 255px 3px 255px / 255px 5px 225px 3px'
@@ -461,7 +464,7 @@ const ContentCard = ({ content, isOpen, onClose, isMobile }) => {
                                                     left: 0,
                                                     width: '100%',
                                                     height: '100%',
-                                                    objectFit: 'fill'
+                                                    objectFit: 'cover'
                                                 }}
                                             />
                                         </div>
@@ -510,7 +513,7 @@ const ContentCard = ({ content, isOpen, onClose, isMobile }) => {
                                 ...getStaggerStyle(200)
                             }}>
                                 <strong>{content.date}</strong>
-                                {content.views && <span>{content.views} views</span>}
+                                {content.views && <span>{content.views}</span>}
                             </div>
 
                             {/* Description */}

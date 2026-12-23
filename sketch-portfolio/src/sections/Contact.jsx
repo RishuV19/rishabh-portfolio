@@ -222,14 +222,12 @@ export default function Contact() {
                     LinkedIn
                   </a>
                   <a
-                    href="https://twitter.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href="tel:+918294854966"
                     style={{ fontSize: '0.95rem', color: 'var(--text-secondary)' }}
                     className="contact-item-hover"
-                    aria-label="Twitter Profile"
+                    aria-label="Phone Number"
                   >
-                    Twitter / X
+                    +91-8294854966
                   </a>
                 </div>
               </div>

@@ -2,7 +2,7 @@ export const skillsData = [
   {
     category: "AI & Multi-LLM",
     description: "Building multi-LLM pipelines, agent workflows, and deep-learning vision systems.",
-    skills: ["Gemini / Groq / Claude", "LangGraph", "PyTorch", "YOLO", "3D CNN", "scikit-learn"]
+    skills: ["Gemini 2.5 / Groq / NVIDIA", "LangGraph", "PyTorch", "YOLO", "3D CNN", "scikit-learn"]
   },
   {
     category: "Frontend & 3D",

@@ -74,20 +74,22 @@ export function useDocumentMeta() {
         if (ogDesc) ogDesc.setAttribute('content', meta.description);
 
         const ogUrl = document.querySelector('meta[property="og:url"]');
-        if (ogUrl) ogUrl.setAttribute('content', `https://shan.dev${meta.path}`);
+        if (ogUrl) ogUrl.setAttribute('content', `https://rishabh-verma-portfolio-three.vercel.app/world${meta.path === '/' ? '/' : meta.path}`);
 
         // Update canonical link
         const canonicalTag = document.querySelector('link[rel="canonical"]');
         if (canonicalTag) {
-            canonicalTag.setAttribute('href', `https://shan.dev${meta.path}`);
+            canonicalTag.setAttribute('href', `https://rishabh-verma-portfolio-three.vercel.app/world${meta.path === '/' ? '/' : meta.path}`);
         }
 
-        // Push to browser history
-        if (!isHandlingPopState.current && lastPushedRoom.current !== currentRoom) {
+        // Skip history mutation when embedded inside the parent portfolio iframe
+        const isEmbedded = typeof window !== 'undefined' && window.self !== window.top;
+        if (!isEmbedded && !isHandlingPopState.current && lastPushedRoom.current !== currentRoom) {
+            const worldPath = meta.path === '/' ? '/world/' : `/world${meta.path}`;
             if (lastPushedRoom.current === undefined) {
-                window.history.replaceState({ room: currentRoom }, '', meta.path);
+                window.history.replaceState({ room: currentRoom }, '', worldPath);
             } else {
-                window.history.pushState({ room: currentRoom }, '', meta.path);
+                window.history.pushState({ room: currentRoom }, '', worldPath);
             }
             lastPushedRoom.current = currentRoom;
         }

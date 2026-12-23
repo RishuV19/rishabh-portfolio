@@ -411,70 +411,74 @@ const IntroMilestone = ({ z, scrollProgressRef }) => {
 };
 
 /**
- * MOCK DATA FOR AWARDS
+ * RISHABH VERMA — VERIFIED PODIUMS, PATENTS & HONOURS
  */
 const AWARDS_DATA = {
     featured: {
         id: 'award-featured',
         layout: 'certificate_grid',
-        title: 'Core Capabilities & Technical Stack',
+        title: 'Flagship Live Builds',
         items: [
-            { label: 'Full Stack Engineering (React / Next.js / Node)', date: 'Active', image: '/textures/about/button.webp', url: '#' },
-            { label: '3D Canvas & WebGL Experiences (Three.js)', date: 'Active', image: '/textures/about/button.webp', url: '#' },
-            { label: 'High-Performance Motion (GSAP / Framer)', date: 'Active', image: '/textures/about/button.webp', url: '#' },
-            { label: 'Database & Cloud Architecture (Supabase / Postgres)', date: 'Active', image: '/textures/about/button.webp', url: '#' },
+            { label: 'Bharat Intelligence — Multi-LLM Civic OS', date: 'Apr 2026', image: '/assets/render-bharat.jpg', url: 'https://bharat-intelligence-eight.vercel.app' },
+            { label: 'CapAble — Internal SIH Winner', date: '2026', image: '/assets/render-capable.jpg', url: 'https://capable-alpha.vercel.app' },
+            { label: 'CogniFlow AI — RuleGPT Governance', date: 'Jun 2026', image: '/assets/render-cogniflow.jpg', url: 'https://cogniflow-ai-analytics-dashboard.vercel.app' },
+            { label: 'Aether Orbital — Collision AI', date: '2026', image: '/assets/render-aether.jpg', url: 'https://frontend-silk-one-18fssednq0.vercel.app' },
         ],
         platformConfig: {
-            label: 'EXPERTISE',
-            color: '#00D9FF',
-            icon: '⭐'
+            label: 'LIVE BUILDS',
+            color: '#6E1423',
+            icon: '🚀'
         }
     },
     sotd: {
         id: 'award-sotd',
         layout: 'certificate_grid',
-        title: 'Frontend & Creative Engineering',
+        title: 'National & University Hackathon Podiums',
         items: [
-            { label: 'React & Next.js Web Engineering', date: '2026', image: '/textures/about/button.webp', url: '#' },
-            { label: '3D WebGL Shaders & Canvas Interactions', date: '2026', image: '/textures/about/button.webp', url: '#' },
-            { label: 'GSAP Scrollytelling & Frame Sequences', date: '2025', image: '/textures/about/button.webp', url: '#' },
-            { label: 'Responsive Mobile-First Interfaces', date: 'Active', image: '/textures/about/button.webp', url: '#' }
+            { label: 'IIT Ropar Pre-AI — 1st Prize (Team ArcLight)', date: '6–7 Feb 2026 · SAIDE, IIT Ropar', image: '/assets/proof-iit-preai.jpg', url: 'https://arclight-ai.vercel.app' },
+            { label: 'STACK SPRINT 1.0 — 1st Prize (MailIQ)', date: 'Mar 2026 · Chandigarh University', image: '/assets/proof-stacksprint.jpg', url: 'https://stacksprint-uv4q.vercel.app' },
+            { label: 'Peace of Code — 2nd Prize (₹15,000)', date: '3–4 Apr 2026 · IIT Ropar (24h)', image: '/assets/proof-peaceofcode.jpg', url: 'https://github.com/RishuV19' },
+            { label: 'TEKATHON 5.0 — Internal SIH Winner', date: '2026 · Chandigarh University', image: '/assets/proof-tekathon.jpg', url: 'https://capable-alpha.vercel.app' }
         ],
         platformConfig: {
-            label: 'DEVELOPER',
-            color: '#00D9FF',
-            icon: '💻'
+            label: 'PODIUMS',
+            color: '#6E1423',
+            icon: '🏆'
         }
     },
     sotm: {
         id: 'award-sotm',
         layout: 'certificate_grid',
-        title: 'Full Stack & Cloud Architecture',
+        title: 'Deep-Tech Patent Applications (10 Filed)',
         items: [
-            { label: 'Node.js & Express REST Infrastructure', date: '2026', image: '/textures/about/button.webp', url: '#' },
-            { label: 'Supabase & PostgreSQL Data Modeling', date: '2025', image: '/textures/about/button.webp', url: '#' },
-            { label: 'Cloud Media & Asset Optimization', date: '2026', image: '/textures/about/button.webp', url: '#' },
-            { label: 'Core Vitals & Sub-Second Hydration', date: 'Active', image: '/textures/about/button.webp', url: '#' }
+            { label: 'NeuroSync — AI Circadian Sleep Mask', date: 'App No. 202611092906', image: '/assets/render-neuro.jpg', url: 'https://github.com/RishuV19' },
+            { label: 'Photonic Sleep Mask — Dawn Simulation', date: 'App No. 202611092904', image: '/assets/story-host-wave.png', url: 'https://github.com/RishuV19' },
+            { label: 'AquaCool Skin — Passive Cooling & Water', date: 'App No. 202611114827', image: '/assets/render-arclight.jpg', url: 'https://github.com/RishuV19' },
+            { label: 'ENERGIVIEW — Electrochromic Smart Window', date: 'App No. 202611114830', image: '/assets/render-bharat.jpg', url: 'https://github.com/RishuV19' },
+            { label: 'SafeLift AI Jack — Predictive Stabilization', date: 'App No. 202611119280', image: '/assets/render-aether.jpg', url: 'https://github.com/RishuV19' },
+            { label: 'DevoidX — Dual-Mode Secure Device', date: 'App No. 202611106954', image: '/assets/render-cogniflow.jpg', url: 'https://github.com/RishuV19' },
+            { label: 'ThermaVent — Zero-Power Fire Escape Window', date: 'App No. 202611112995', image: '/assets/story-island-lighthouse.png', url: 'https://github.com/RishuV19' }
         ],
         platformConfig: {
-            label: 'FULL STACK',
-            color: '#00D9FF',
-            icon: '⚡'
+            label: 'PATENTS',
+            color: '#6E1423',
+            icon: '📜'
         }
     },
     other: {
         id: 'award-other',
         layout: 'certificate_grid',
-        title: 'Creative Engineering & UI Design',
+        title: 'Honours, Experience & Leadership',
         items: [
-            { label: 'Interactive Storytelling & Physics', date: '2026', image: '/textures/about/button.webp', url: '#' },
-            { label: 'Awwwards-Level Design Systems', date: '2025', image: '/textures/about/button.webp', url: '#' },
-            { label: 'Fluid Motion & Tactile Interactions', date: '2026', image: '/textures/about/button.webp', url: '#' }
+            { label: 'Excellence Achievers Award — Abhyutthanam', date: 'May 2026 · Chandigarh University', image: '/assets/proof-excellence.jpg', url: 'https://www.linkedin.com/in/rishabhverma1916/' },
+            { label: 'Vibe Coding Hack — 2nd National (CogniFlow)', date: 'Jun 2026 · National Online', image: '/assets/story-vibecoding.png', url: 'https://cogniflow-ai-analytics-dashboard.vercel.app' },
+            { label: 'Android App Developer Intern — Wipro', date: 'Nov 2024 – Jan 2025', image: '/assets/story-pose-steer.png', url: 'https://www.linkedin.com/in/rishabhverma1916/' },
+            { label: 'Web Developer — Rotaract International Club', date: 'Jun 2025 – Present', image: '/assets/story-pose-victory.png', url: 'https://github.com/RishuV19' }
         ],
         platformConfig: {
-            label: 'CREATIVE',
-            color: '#00D9FF',
-            icon: '🎨'
+            label: 'HONOURS',
+            color: '#6E1423',
+            icon: '👑'
         }
     }
 };
@@ -633,7 +637,7 @@ const AwardsMilestone = ({ z, scrollProgressRef }) => {
                 anchorY="middle"
                 font="/fonts/RubikScribble-Regular.ttf"
             >
-                CAPABILITIES
+                ACHIEVEMENTS
             </Text>
 
             {/* === SOTD (behind SOTY, rendered second) === */}
@@ -682,7 +686,7 @@ const AwardsMilestone = ({ z, scrollProgressRef }) => {
                     anchorY="middle"
                     font="/fonts/CabinSketch-Bold.ttf"
                 >
-                    DEVELOPER
+                    PODIUMS
                 </Text>
                 {/* CAPACITY SUBTITLE */}
                 <Text
@@ -693,7 +697,7 @@ const AwardsMilestone = ({ z, scrollProgressRef }) => {
                     anchorY="middle"
                     font="/fonts/CabinSketch-Regular.ttf"
                 >
-                    React & Next.js
+                    5x Hackathon Wins
                 </Text>
             </group>
 
@@ -743,7 +747,7 @@ const AwardsMilestone = ({ z, scrollProgressRef }) => {
                     anchorY="middle"
                     font="/fonts/CabinSketch-Bold.ttf"
                 >
-                    FULL STACK
+                    PATENTS
                 </Text>
                 {/* CAPACITY SUBTITLE */}
                 <Text
@@ -754,7 +758,7 @@ const AwardsMilestone = ({ z, scrollProgressRef }) => {
                     anchorY="middle"
                     font="/fonts/CabinSketch-Regular.ttf"
                 >
-                    Node & Databases
+                    10 Deep-Tech Filings
                 </Text>
             </group>
 
@@ -803,7 +807,7 @@ const AwardsMilestone = ({ z, scrollProgressRef }) => {
                     anchorY="middle"
                     font="/fonts/CabinSketch-Bold.ttf"
                 >
-                    CREATIVE
+                    HONOURS
                 </Text>
                 {/* CAPACITY SUBTITLE */}
                 <Text
@@ -814,7 +818,7 @@ const AwardsMilestone = ({ z, scrollProgressRef }) => {
                     anchorY="middle"
                     font="/fonts/CabinSketch-Regular.ttf"
                 >
-                    3D & Motion Physics
+                    CU · Wipro · Rotaract
                 </Text>
             </group>
         </group>
@@ -924,7 +928,7 @@ const JourneyMilestone = ({ z, scrollProgressRef }) => {
                 anchorY="middle"
                 font="/fonts/CabinSketch-Regular.ttf"
             >
-                Full Stack & Creative Engineering Roadmap
+                Chandigarh University · Wipro · Team ArcLight
             </Text>
 
             {/* === UO ISLAND (Left) === */}
@@ -946,7 +950,7 @@ const JourneyMilestone = ({ z, scrollProgressRef }) => {
                     anchorY="middle"
                     font="/fonts/CabinSketch-Bold.ttf"
                 >
-                    FULL STACK
+                    WIPRO &amp; CU
                 </Text>
             </group>
 
@@ -969,7 +973,7 @@ const JourneyMilestone = ({ z, scrollProgressRef }) => {
                     anchorY="middle"
                     font="/fonts/CabinSketch-Bold.ttf"
                 >
-                    CREATIVE DEV
+                    TEAM ARCLIGHT
                 </Text>
             </group>
         </group>

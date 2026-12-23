@@ -33,52 +33,52 @@ export const GALLERY_INTERACTION_AUDIO_SETTINGS = {
     rolloff: 2        // How fast the sound fades away (exponential)
 };
 
-// Define the unique projects and their textures
+// Rishabh Verma's real flagship builds & live deployments
 const FALLBACK_PROJECTS = [
     {
-        id: 'apple-vision-pro',
-        title: 'APPLE VISION PRO EXPERIENCE',
-        front: '/textures/gallery/timberkittyprzod.webp',
-        painted: '/textures/gallery/timberkittyprzod_painted.webp',
-        url: '#project/apple-vision-pro',
-        description: 'A spatial computing web showcase with frame-by-frame 3D canvas interaction, luxury depth glass rendering, and scroll mechanics.',
-        techStack: ['/textures/gallery/reactlogo.webp', '/textures/gallery/htmllogo.webp', '/textures/gallery/csslogo.webp']
+        id: 'bharat-intelligence',
+        title: 'BHARAT INTELLIGENCE',
+        front: '/assets/render-bharat.jpg',
+        painted: '/assets/render-bharat.jpg',
+        url: 'https://bharat-intelligence-eight.vercel.app',
+        description: 'National decision & civic-governance OS uniting multi-LLM routing (Groq, NVIDIA, Gemini) with Supabase, Three.js, D3.js & Leaflet telemetry across six strategic domains.',
+        techStack: ['/textures/gallery/reactlogo.webp', '/textures/gallery/jslogo.webp', '/textures/gallery/tailwindlogo.webp']
     },
     {
-        id: 'bmw-m4-gt3',
-        title: 'BMW M4 GT3 EVO SHOWCASE',
-        front: '/textures/gallery/monetuneprzod.webp',
-        painted: '/textures/gallery/monetuneprzod_painted.webp',
-        url: '#project/bmw-m4-gt3',
-        description: 'An interactive automotive experience featuring 360° image sequence animation, live telemetry HUD displays, and Web Audio synthesis.',
+        id: 'capable',
+        title: 'CAPABLE PLATFORM',
+        front: '/assets/render-capable.jpg',
+        painted: '/assets/render-capable.jpg',
+        url: 'https://capable-alpha.vercel.app',
+        description: 'Internal SIH 2026 (TEKATHON 5.0) Winner. Replaces static resumes with proctored Monaco coding suites, voice AI interviews & ArcLight ML trained on 12,000+ hiring records.',
+        techStack: ['/textures/gallery/reactlogo.webp', '/textures/gallery/firebaselogo.webp', '/textures/gallery/jslogo.webp']
+    },
+    {
+        id: 'cogniflow',
+        title: 'COGNIFLOW AI',
+        front: '/assets/render-cogniflow.jpg',
+        painted: '/assets/render-cogniflow.jpg',
+        url: 'https://cogniflow-ai-analytics-dashboard.vercel.app',
+        description: '2nd Place National Vibe Coding Hackathon. RuleGPT (Groq Llama 3.3 70B + Gemini) compiles plain-English policies into audited JSON Logic ASTs with PSI/KS drift checks.',
+        techStack: ['/textures/gallery/reactlogo.webp', '/textures/gallery/jslogo.webp', '/textures/gallery/tailwindlogo.webp']
+    },
+    {
+        id: 'aether',
+        title: 'AETHER ORBITAL',
+        front: '/assets/render-aether.jpg',
+        painted: '/assets/render-aether.jpg',
+        url: 'https://frontend-silk-one-18fssednq0.vercel.app',
+        description: 'Real-time satellite orbital simulation & AI collision-avoidance platform with React + Three.js frontend and FastAPI + NumPy + SciPy backend.',
         techStack: ['/textures/gallery/reactlogo.webp', '/textures/gallery/jslogo.webp', '/textures/gallery/csslogo.webp']
     },
     {
-        id: 'luxury-tailor',
-        title: 'LUXURY TAILOR WEBSITE',
-        front: '/textures/gallery/bioprzod.webp',
-        painted: '/textures/gallery/bioprzod_painted.webp',
-        url: '#project/luxury-tailor',
-        description: 'An elegant editorial web experience for a haute couture tailoring house featuring fluid fabric motion, interactive sizing, and luxury UX.',
-        techStack: ['/textures/gallery/reactlogo.webp', '/textures/gallery/htmllogo.webp', '/textures/gallery/csslogo.webp']
-    },
-    {
-        id: 'fashion-jewellery-ecommerce',
-        title: 'JEWELLERY ECOMMERCE ENGINE',
-        front: '/textures/gallery/youngmultiprzod.webp',
-        painted: '/textures/gallery/youngmultiprzod_painted.webp',
-        url: '#project/fashion-jewellery-ecommerce',
-        description: 'A full stack luxury jewellery platform built for speed and aesthetics, featuring sub-second edge filtering, real-time cart sync, and cloud media pipelines.',
-        techStack: ['/textures/gallery/reactlogo.webp', '/textures/gallery/jslogo.webp', '/textures/gallery/csslogo.webp']
-    },
-    {
-        id: 'photography-accessories-platform',
-        title: 'PHOTOGRAPHY ACCESSORIES ENGINE',
-        front: '/textures/gallery/monetuneprzod.webp',
-        painted: '/textures/gallery/monetuneprzod_painted.webp',
-        url: '#project/photography-accessories-platform',
-        description: 'A precision full stack gear platform engineered for professional photographers, featuring camera lens compatibility matrices and dark UI.',
-        techStack: ['/textures/gallery/reactlogo.webp', '/textures/gallery/jslogo.webp', '/textures/gallery/csslogo.webp']
+        id: 'mailiq',
+        title: 'MAILIQ TRIAGE',
+        front: '/assets/render-mailiq.jpg',
+        painted: '/assets/render-mailiq.jpg',
+        url: 'https://stacksprint-uv4q.vercel.app',
+        description: '1st Prize STACK SPRINT 1.0 winner. Scans Gmail threads with Google Gemini 2.5 Flash and places Neon PostgreSQL rate-limited Twilio Voice wake-up calls.',
+        techStack: ['/textures/gallery/reactlogo.webp', '/textures/gallery/firebaselogo.webp', '/textures/gallery/jslogo.webp']
     }
 ];
 

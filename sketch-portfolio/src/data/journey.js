@@ -11,7 +11,7 @@ export const journeyData = [
     title: "STACK SPRINT 1.0 — 1st Prize",
     period: "Mar 2026 · Chandigarh University",
     description:
-      "Engineered MailIQ, a full-stack AI email triage agent connecting Gmail OAuth to Claude Sonnet to catch high-stakes deadlines and fire automated Twilio Voice phone escalations guarded by PostgreSQL rate-limiting."
+      "Engineered MailIQ, a full-stack AI email triage agent connecting Gmail OAuth to Google Gemini 2.5 Flash to catch high-stakes deadlines and fire automated Twilio Voice phone escalations guarded by Neon PostgreSQL rate-limiting."
   },
   {
     phase: "Case 03",

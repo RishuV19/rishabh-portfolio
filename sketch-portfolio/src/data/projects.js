@@ -35,6 +35,7 @@ export const projects = [
       "Winner of TEKATHON 5.0 (Internal SIH 2026). Replaces static resumes with proctored coding suites, voice AI interviews, and ArcLight ML trained on 12,000+ records.",
     tags: ["React", "TypeScript", "FastAPI", "scikit-learn", "Firebase", "Monaco"],
     image: "/assets/render-capable.jpg",
+    url: "https://capable-alpha.vercel.app",
     caseStudy: {
       overview:
         "Multi-role platform connecting candidates, employers, institutions, and faculty through verified assessment telemetry instead of unverified PDF resumes.",
@@ -63,6 +64,7 @@ export const projects = [
       "2nd Place National Vibe Coding Hackathon. Compiles plain-English compliance policies into executable JSON Logic ASTs with PSI/KS drift checks and Monte Carlo sims.",
     tags: ["React", "FastAPI", "LangGraph", "Groq Llama 3.3", "Python"],
     image: "/assets/render-cogniflow.svg",
+    url: "https://cogniflow-ai-analytics-dashboard.vercel.app",
     caseStudy: {
       overview:
         "Enterprise AI governance suite featuring RuleGPT (Groq Llama 3.3 70B + Gemini) for deterministic rule compilation and statistical drift auditing.",
@@ -89,26 +91,27 @@ export const projects = [
     category: "Orbital Simulation & Collision AI",
     shortDescription:
       "Real-time satellite orbital mechanics and conjunction-assessment engine computing debris encounter probabilities and fuel-optimal avoidance burns.",
-    tags: ["Python", "Orbital Physics", "Predictive AI", "3D Kinematics"],
+    tags: ["React", "Three.js", "FastAPI", "Python", "SciPy"],
     image: "/assets/render-aether.jpg",
+    url: "https://frontend-silk-one-18fssednq0.vercel.app",
     caseStudy: {
       overview:
         "High-precision simulation environment modelling LEO/MEO constellation trajectories, close-approach alerts, and AI-assisted maneuver planning.",
       challenge:
         "Computing accurate conjunction geometry across multi-shell orbits while streaming telemetry for smooth 3D inspection.",
       approach:
-        "Engineered a Python physics core computing perturbation vectors and minimum miss-distance alerts in real time.",
+        "Engineered a FastAPI + NumPy + SciPy physics backend paired with a React + Three.js orbital visualizer.",
       solution:
         "Outputs fuel-optimal delta-v avoidance burn trajectories ready for 3D orbital visualization.",
-      technologies: ["Python", "Orbital Physics", "Predictive AI", "3D Kinematics", "Telemetry"],
+      technologies: ["React", "Three.js", "FastAPI", "Python", "SciPy"],
       keyFeatures: [
         "Real-time LEO/MEO conjunction geometry assessment",
         "Fuel-optimal delta-v collision avoidance solver",
         "Analytical telemetry streaming for 3D visualization"
       ],
       performance: "Real-time multi-satellite perturbation simulation.",
-      outcome: "Open-source orbital safety research repository on GitHub.",
-      results: "github.com/RishuV19/aether"
+      outcome: "Deployed live on Vercel & Render.",
+      results: "Live at frontend-silk-one-18fssednq0.vercel.app"
     }
   },
   {
@@ -116,23 +119,24 @@ export const projects = [
     title: "MailIQ Triage",
     category: "AI Email Triage & Twilio Voice",
     shortDescription:
-      "1st Prize STACK SPRINT 1.0 winner. Uses Claude Sonnet to detect critical Gmail deadlines and trigger automated Twilio Voice wake-up calls.",
-    tags: ["React", "Node.js", "PostgreSQL", "Gmail API", "Twilio Voice", "Claude"],
+      "1st Prize STACK SPRINT 1.0 winner. Uses Google Gemini 2.5 Flash to detect critical Gmail deadlines and trigger automated Twilio Voice wake-up calls.",
+    tags: ["React 18", "Node.js", "Neon PostgreSQL", "Gmail API", "Twilio Voice", "Gemini 2.5"],
     image: "/assets/render-mailiq.jpg",
+    url: "https://stacksprint-uv4q.vercel.app",
     caseStudy: {
       overview:
         "Full-stack SaaS preventing missed academic and career deadlines by combining LLM triage with real-time voice escalation.",
       challenge:
         "Filtering urgent actionable deadlines out of noisy inboxes without triggering duplicate spam phone calls.",
       approach:
-        "Connected Gmail OAuth to Claude Sonnet triage agents with PostgreSQL rate-limiting safeguards controlling Twilio Voice dispatch.",
+        "Connected Gmail OAuth to Gemini 2.5 Flash structured JSON triage agents with Neon PostgreSQL rate-limiting safeguards controlling Twilio Voice dispatch.",
       solution:
         "Automated phone escalations fire strictly on verified high-priority sender rules and deadlines.",
-      technologies: ["React", "Node.js", "PostgreSQL", "Gmail API", "Twilio Voice", "Claude Sonnet"],
+      technologies: ["React 18", "Node.js", "Neon PostgreSQL", "Gmail API", "Twilio Voice", "Gemini 2.5"],
       keyFeatures: [
         "Live Gmail OAuth ingestion with dynamic sender filters",
-        "Claude Sonnet deadline & urgency extraction agent",
-        "PostgreSQL rate-limited Twilio Voice phone escalation"
+        "Gemini 2.5 Flash deadline & urgency extraction agent",
+        "PostgreSQL circuit-breaker Twilio Voice phone escalation"
       ],
       performance: "Zero duplicate alerts via transactional PG rate-limit locks.",
       outcome: "Won 1st Prize at STACK SPRINT 1.0, Chandigarh University.",
