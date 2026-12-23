@@ -1,8 +1,17 @@
 {
   "framework": "vite",
-  "buildCommand": "npm run build",
+  "installCommand": "npm install && npm --prefix sketch-portfolio install",
+  "buildCommand": "npm run build:all",
   "outputDirectory": "dist",
   "rewrites": [
+    { "source": "/world", "destination": "/world/index.html" },
+    { "source": "/world/", "destination": "/world/index.html" },
+    { "source": "/textures/(.*)", "destination": "/world/textures/$1" },
+    { "source": "/sounds/(.*)", "destination": "/world/sounds/$1" },
+    { "source": "/fonts/(.*)", "destination": "/world/fonts/$1" },
+    { "source": "/images/(.*)", "destination": "/world/images/$1" },
+    { "source": "/cursors/(.*)", "destination": "/world/cursors/$1" },
+    { "source": "/world/(.*)", "destination": "/world/index.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }

@@ -9,7 +9,7 @@ const SKETCH_WORLD_URL =
   (import.meta as unknown as { env?: { VITE_SKETCH_WORLD_URL?: string; PROD?: boolean } }).env
     ?.VITE_SKETCH_WORLD_URL ||
   ((import.meta as unknown as { env?: { PROD?: boolean } }).env?.PROD
-    ? 'https://rishabh-sketch-world.vercel.app/'
+    ? '/world/'
     : 'http://127.0.0.1:5174/');
 
 const HARBOUR_GIF = '/assets/Sunset Harbor Wave Animation.gif';

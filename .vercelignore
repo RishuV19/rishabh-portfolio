@@ -1,6 +1,8 @@
-sketch-portfolio
 dist
 node_modules
+sketch-portfolio/node_modules
+sketch-portfolio/dist
+sketch-portfolio/.vercel
 public/assets.zip
 public/assets/3d gif
 public/assets/voyage

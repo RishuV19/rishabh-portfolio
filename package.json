@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
+    "build:all": "tsc && vite build && npm --prefix sketch-portfolio run build",
     "preview": "vite preview"
   },
   "dependencies": {

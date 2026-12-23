@@ -2,11 +2,11 @@
 
 Editorial cream-and-burgundy developer portfolio (`React 18` + `Vite` + `Lenis` + `GSAP` + `WebGL`) seamlessly connected via a live WebGL curling paper tear to an interactive hand-drawn 3D Sketch World (`React 19` + `Three.js` + `React Three Fiber` + `Vite`).
 
-## Live Deployments
+## Live Deployment (Single Vercel Project)
 
-- **Main Portfolio:** https://rishabh-verma-portfolio-three.vercel.app
-- **3D Sketch World:** https://rishabh-sketch-world.vercel.app
-- **GitHub:** https://github.com/RishuV19
+- **Portfolio:** https://rishabh-verma-portfolio-three.vercel.app
+- **3D Sketch World:** https://rishabh-verma-portfolio-three.vercel.app/world/
+- **GitHub:** https://github.com/RishuV19/rishabh-portfolio
 
 ## Featured Projects (Verified Live Links & Stacks)
 
@@ -47,7 +47,7 @@ npm install
 npm run dev
 ```
 
-In production, `src/components/JourneyDiaryPortal.tsx` connects automatically to `https://rishabh-sketch-world.vercel.app/` (and supports overriding via `VITE_SKETCH_WORLD_URL`).
+In production, `npm run build:all` builds the main portfolio into `dist/` and the 3D Sketch World into `dist/world/`, served together from **one single Vercel project** via `vercel.json` rewrites. `src/components/JourneyDiaryPortal.tsx` connects automatically to `/world/` (same-origin, zero CORS) and still supports overriding via `VITE_SKETCH_WORLD_URL`.
 
 ## Credits
 
